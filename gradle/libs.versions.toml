@@ -1,0 +1,18 @@
+[versions]
+paperVersion = "1.21.11-R0.1-SNAPSHOT"
+
+# dependencies
+jetbrains-annotations = "26.1.0"
+kiban = "1.0-SNAPSHOT"
+
+# plugins
+shadow = "9.4.2"
+paperweight-userdev = "2.0.0-beta.19"
+
+[libraries]
+jetbrains-annotations = { group = "org.jetbrains", name = "annotations", version.ref = "jetbrains-annotations" }
+kiban = { group = "gg.saki.kiban", name = "core", version.ref = "kiban" }
+
+[plugins]
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }
+paperweight-userdev = { id = "io.papermc.paperweight.userdev", version.ref = "paperweight-userdev" }

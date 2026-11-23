@@ -1,0 +1,14 @@
+name: KibanHologramAddon
+description: $description
+version: '${version}'
+main: gg.saki.kibanHologramAddon.KibanHologramAddon
+api-version: '1.21.11'
+load: POSTWORLD
+authors: [ ROH0N ]
+website: saki.gg
+dependencies:
+  server:
+    Kiban:
+      load: BEFORE
+      required: true
+      join-classpath: true
